@@ -1,0 +1,4 @@
+[application]
+config/name="masaeedi-app"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.2")
